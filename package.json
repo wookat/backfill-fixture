@@ -1,0 +1,7 @@
+{
+  "name": "backfill-fixture",
+  "version": "1.0.0",
+  "description": "Tiny web app fixture for clone backfill verification",
+  "scripts": {"dev": "vite"},
+  "dependencies": {"vue": "^3.4.0"}
+}
